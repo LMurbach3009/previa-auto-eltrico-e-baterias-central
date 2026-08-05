@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central | Auto Elétrico e Baterias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 
+                        display: ['Oswald', 'sans-serif'],
+                        body: ['Roboto', 'sans-serif']
+                    },
+                    colors: {
+                        brand: '#FF5722',
+                        dark: '#1E293B',
+                        slate: '#475569',
+                        light: '#F1F5F9'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F1F5F9; color: #1E293B; }
+        
+        .floating-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            transform: translateY(100%);
+            transition: transform 0.4s ease-in-out;
+            background: linear-gradient(to top, rgba(241, 245, 249, 1) 50%, rgba(241, 245, 249, 0));
+            z-index: 50;
+        }
+        .floating-bar.show { transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased font-body flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="w-full bg-white border-b-4 border-brand sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-brand text-white flex items-center justify-center rounded">
+                    <i class="ph-bold ph-lightning text-2xl"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display font-bold text-xl uppercase leading-none">Central</span>
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-slate">Auto Elétrico & Baterias</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex gap-6 font-display uppercase tracking-wider text-sm font-semibold">
+                <a href="#tradicao" class="hover:text-brand transition-colors">Tradição</a>
+                <a href="#servicos" class="hover:text-brand transition-colors">Serviços</a>
+                <a href="#baterias" class="hover:text-brand transition-colors">Baterias</a>
+                <a href="#contato" class="hover:text-brand transition-colors">Contato</a>
+            </nav>
+            <a href="https://wa.me/5516997034212" class="hidden md:flex bg-dark text-white px-6 py-2 font-display uppercase font-bold hover:bg-brand transition-colors rounded">
+                (16) 99703-4212
+            </a>
+            <button class="md:hidden text-dark text-3xl"><i class="ph ph-list"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative bg-dark text-white py-20 md:py-32 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1621360841013-c76831f137eb?auto=format&fit=crop&q=80&w=1200" alt="Baterias automotivas" class="w-full h-full object-cover opacity-20 mix-blend-luminosity" />
+        </div>
+        <div class="max-w-7xl mx-auto px-4 md:px-6 relative z-10 flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-3/5">
+                <div class="bg-brand text-white inline-block px-3 py-1 font-display font-bold uppercase text-sm mb-6 rounded-sm">
+                    No coração de São Carlos
+                </div>
+                <h1 class="font-display text-5xl md:text-7xl font-bold uppercase leading-[1.1] mb-6">
+                    Sua segurança<br/>não pode parar.
+                </h1>
+                <p class="text-light/80 text-lg md:text-xl font-light mb-10 max-w-lg">
+                    A referência definitiva em auto elétrica e troca de baterias no Centro de São Carlos. Rapidez, confiança e peças originais para você seguir viagem.
+                </p>
+                <a href="https://wa.me/5516997034212" class="inline-flex items-center justify-center bg-brand text-white px-8 py-4 font-display font-bold uppercase text-lg hover:bg-white hover:text-dark transition-colors rounded shadow-lg">
+                    Agendar / Pedir Bateria
+                </a>
+            </div>
+            <div class="md:w-2/5 w-full bg-white text-dark p-8 rounded shadow-2xl border-t-8 border-brand">
+                <h3 class="font-display text-3xl font-bold uppercase mb-4">SOS Baterias</h3>
+                <p class="text-slate mb-6 font-medium">Ficou na mão? Entregamos e instalamos a bateria certa para o seu veículo rapidamente.</p>
+                <div class="flex items-center gap-4 bg-light p-4 rounded mb-6">
+                    <i class="ph-fill ph-battery-full text-4xl text-brand"></i>
+                    <div>
+                        <p class="font-bold">Todas as Marcas</p>
+                        <p class="text-sm text-slate">Heliar, Moura, Zetta</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5516997034212" class="block w-full bg-dark text-white text-center py-4 font-display font-bold uppercase hover:bg-brand transition-colors rounded">
+                    Chamar no WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tradição -->
+    <section id="tradicao" class="py-24 px-4 md:px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="font-display text-4xl md:text-5xl font-bold uppercase mb-8 text-dark">Confiança construída com trabalho.</h2>
+            <p class="text-lg text-slate leading-relaxed mb-8">
+                Localizados estrategicamente na Rua Episcopal, atendemos gerações de motoristas em São Carlos. Nosso compromisso é o diagnóstico honesto: trocamos apenas o que é necessário e utilizamos componentes de alta durabilidade.
+            </p>
+            <p class="text-lg text-slate leading-relaxed">
+                Temos orgulho de ser a oficina de bairro com tecnologia de ponta, unindo o atendimento próximo à competência técnica que os carros modernos exigem.
+            </p>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-24 px-4 md:px-6 bg-white border-y border-slate/10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-display text-4xl md:text-5xl font-bold uppercase mb-16 text-center text-dark">Serviços Completos</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 1 -->
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-20 h-20 bg-light rounded-full flex items-center justify-center text-brand mb-6 group-hover:bg-brand group-hover:text-white transition-colors shadow-md">
+                        <i class="ph-fill ph-engine text-4xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold uppercase mb-3">Motor de Partida</h3>
+                    <p class="text-slate text-sm">Manutenção, recondicionamento e troca para partidas sempre eficientes.</p>
+                </div>
+                <!-- 2 -->
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-20 h-20 bg-light rounded-full flex items-center justify-center text-brand mb-6 group-hover:bg-brand group-hover:text-white transition-colors shadow-md">
+                        <i class="ph-fill ph-lightning text-4xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold uppercase mb-3">Alternadores</h3>
+                    <p class="text-slate text-sm">Recuperação e troca de componentes para garantir o carregamento ideal.</p>
+                </div>
+                <!-- 3 -->
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-20 h-20 bg-light rounded-full flex items-center justify-center text-brand mb-6 group-hover:bg-brand group-hover:text-white transition-colors shadow-md">
+                        <i class="ph-fill ph-lightbulb text-4xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold uppercase mb-3">Iluminação</h3>
+                    <p class="text-slate text-sm">Regulagem de faróis, troca de lâmpadas e instalação de LED/Xenon automotivo.</p>
+                </div>
+                <!-- 4 -->
+                <div class="flex flex-col items-center text-center group">
+                    <div class="w-20 h-20 bg-light rounded-full flex items-center justify-center text-brand mb-6 group-hover:bg-brand group-hover:text-white transition-colors shadow-md">
+                        <i class="ph-fill ph-plugs text-4xl"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold uppercase mb-3">Injeção & Chicote</h3>
+                    <p class="text-slate text-sm">Escaneamento eletrônico, reparo de chicotes oxidados e limpeza de bicos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="py-24 px-4 md:px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-display text-4xl font-bold uppercase mb-16 text-center text-dark">Nossos Clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded shadow-md border-t-4 border-dark">
+                    <div class="text-brand mb-4 flex gap-1"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                    <p class="text-slate font-medium mb-6">"Ótimo atendimento. Precisava de uma bateria com urgência, me indicaram a melhor opção com preço justo. A instalação foi rápida."</p>
+                    <p class="font-display font-bold uppercase text-dark">— Cliente Fiel</p>
+                </div>
+                <div class="bg-white p-8 rounded shadow-md border-t-4 border-dark">
+                    <div class="text-brand mb-4 flex gap-1"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                    <p class="text-slate font-medium mb-6">"Fui por indicação pra arrumar o alternador do meu carro. Serviço muito transparente, me mostraram as peças velhas e ficou perfeito."</p>
+                    <p class="font-display font-bold uppercase text-dark">— Cliente Fiel</p>
+                </div>
+                <div class="bg-white p-8 rounded shadow-md border-t-4 border-dark">
+                    <div class="text-brand mb-4 flex gap-1"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                    <p class="text-slate font-medium mb-6">"Melhor auto elétrica da região do centro! Muito prático deixar o carro lá. O pessoal é extremamente capaz."</p>
+                    <p class="font-display font-bold uppercase text-dark">— Cliente Fiel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-24 px-4 md:px-6 bg-dark text-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16">
+            <div class="md:w-1/2">
+                <h2 class="font-display text-4xl md:text-5xl font-bold uppercase mb-8 text-brand">Ponto Central.</h2>
+                
+                <div class="mb-8">
+                    <h4 class="font-display text-xl uppercase mb-2 opacity-70">Endereço</h4>
+                    <p class="text-lg">R. Episcopal, 1771 - Centro<br>São Carlos - SP, 13560-049</p>
+                </div>
+                
+                <div class="mb-8">
+                    <h4 class="font-display text-xl uppercase mb-2 opacity-70">Atendimento / SOS Baterias</h4>
+                    <a href="https://wa.me/5516997034212" class="text-2xl font-bold hover:text-brand transition-colors">(16) 99703-4212</a>
+                </div>
+                
+                <a href="https://wa.me/5516997034212" class="inline-flex items-center gap-2 bg-brand text-white px-8 py-3 font-display font-bold uppercase rounded hover:bg-white hover:text-dark transition-colors">
+                    <i class="ph-bold ph-whatsapp-logo text-xl"></i> Fale Conosco
+                </a>
+            </div>
+            
+            <div class="md:w-1/2 h-[400px] bg-slate rounded overflow-hidden shadow-xl border border-white/10">
+                <iframe src="https://maps.google.com/maps?q=R.%20Episcopal,%201771%20-%20Centro,%20S%C3%A3o%20Carlos&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#151D2A] text-slate py-8 px-4 md:px-6 text-sm text-center">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Auto Elétrico e Baterias Central.</p>
+            <p class="text-xs">Prévia conceitual produzida por Antigravity AI. Não é um site oficial.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Bar -->
+    <div id="floating-bar" class="floating-bar pt-24 pb-8 px-4 md:px-6 flex flex-col md:flex-row items-center justify-center gap-6">
+        <p class="font-display font-bold text-2xl text-dark uppercase tracking-wide text-center">Para mais informações entre em contato:</p>
+        <a href="https://wa.me/5516997034212" class="bg-brand text-white px-8 py-4 font-display font-bold uppercase text-xl rounded shadow-2xl hover:-translate-y-1 transition-transform flex items-center gap-2">
+            <i class="ph-bold ph-whatsapp-logo text-2xl"></i> (16) 99703-4212
+        </a>
+    </div>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const scrollPosition = window.innerHeight + window.scrollY;
+            const threshold = document.body.offsetHeight - 800;
+            if (scrollPosition > threshold) {
+                document.getElementById('floating-bar').classList.add('show');
+            } else {
+                document.getElementById('floating-bar').classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
